@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using AmongUs.GameOptions;
 using UnityEngine;
 
 namespace MetaviboraMod
